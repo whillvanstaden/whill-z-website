@@ -15,3 +15,14 @@ Emergency sources remain separate: Western Cape Government https://www.westernca
 Homepage main/footer, artwork, original stylesheet and existing follow/music links are preserved. Unit checks cover 48 records, category counts, location/search/category combinations, safe links and campaign gating. Browser checks cover 1280px desktop and 390px mobile, combined Crossroads/Pretoria/private filter (one match), Online location (five matches), clear reset (48), and no document overflow. Test fixtures live outside the website.
 
 Before publication, finish outstanding contact/schedule checks and report changes for review. No additional directory attachment is required. The BackaBuddy campaign can be supplied later while the button remains hidden.
+
+
+## Expanded awareness page
+
+Added eight exclusive, collapsed-by-default ARIA button panels in impact/recovery.html, controlled by impact/awareness.js. Directory markup is moved once into panel 7; data and directory logic are unchanged. Buttons 5/6 open that component. Emergency numbers remain outside the collapsible content. Native Enter/Space work; 180ms height/opacity transitions respect reduced-motion preferences and rapid toggles cancel previous animation safely. Personal disclaimer also added after the Mental Health introduction.
+
+Educational source review: NIDA/SAMHSA cover treatability and relapse; AAP HealthyChildren, Partnership to End Addiction and the US government parent-conversation article support calm communication and professional assessment. NHS alcohol-poisoning guidance supports urgent care/recovery-position advice; UK alcohol guidance and NICE NG215 support medically guided withdrawal. This is a published-guidance review, not a clinical review of an individual's circumstances. Local age eligibility and treatment recommendations require an appropriately qualified professional. Broad warning signs are not diagnostic. No statistics were added.
+
+Emergency 112/10177 matched Western Cape Government; SADAG substance abuse 0800 121 314 matched SADAG's official page. Existing verified crisis information is preserved. SANCA website returned HTTP500, SAMHSA HTTP403 and gov.za timed out; these are flagged for recheck, not called definitively invalid. Other source links passed, including AAP, NIDA PDF, NHS and UK alcohol guidance. The existing 42 pending directory verifications still apply. BackaBuddy remains hidden. Nothing deployed.
+
+Browser checks: all eight buttons activated with Enter in sequence, one expanded at a time; Space closes; pointer close checked; rehabilitation link opens panel 7; location/search still return Crossroads Pretoria (one match). Layout checked at 1280 and 390 CSS pixels with no horizontal overflow; mobile buttons measured at least 72px tall. Shared directory data compared byte-for-byte (normalized line endings) with impact-directory-baseline-20261208. Original homepage preservation checks pass.
