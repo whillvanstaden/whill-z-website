@@ -1,0 +1,62 @@
+/* Secondary Impact pages use the existing artist colours and type system. */
+[hidden]{display:none!important}
+.site-nav>div{gap:clamp(12px,2vw,32px)}
+.impact-nav{position:relative;flex:none;color:inherit;z-index:60}
+.impact-nav summary{list-style:none;cursor:pointer;font:700 12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:12px 0;min-height:44px;display:flex;align-items:center;gap:6px}
+.impact-nav summary::-webkit-details-marker{display:none}
+.impact-nav summary:hover,.impact-nav[open] summary{color:#cf91ff}
+.impact-nav summary:focus-visible{outline:3px solid #ab55ff;outline-offset:5px}
+.impact-menu{position:absolute;right:0;top:100%;width:285px;max-width:calc(100vw - 32px);display:flex;flex-direction:column;background:#080808;border:1px solid #555;padding:8px;box-shadow:0 12px 24px #0005}
+.impact-menu a{display:block;min-height:44px;padding:14px 12px;font:600 12px/1.5 Arial,sans-serif;letter-spacing:.4px;text-transform:none;color:#fff}
+.impact-menu a:hover,.impact-menu a[aria-current="page"]{color:#e1b9ff;background:#21132c}
+.skip-link{position:absolute;left:16px;top:0;z-index:100;background:#fff;color:#111;padding:14px;transform:translateY(-120%)}
+.skip-link:focus{transform:translateY(0)}
+.impact-content{max-width:1140px;margin:auto;padding:28px 40px 60px;line-height:1.75}
+.impact-breadcrumb{font-size:12px;letter-spacing:1px;margin:0 0 45px;color:#555}
+.impact-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.impact-intro{max-width:900px;margin-bottom:38px}
+.impact-intro h1{font-size:clamp(42px,5.5vw,70px);line-height:1.05;margin:18px 0 0}
+.impact-intro .accent{margin:22px 0}
+.impact-lead{font-size:clamp(19px,2vw,25px);font-weight:bold;margin:0}
+.impact-prose{max-width:780px;font-size:16px}
+.impact-prose p{margin:0 0 22px}
+.impact-content h2{font-size:clamp(29px,3vw,40px);line-height:1.15;margin:0 0 18px}
+.mission-message{border-left:3px solid #a335ff;padding:8px 0 8px 22px;margin-top:32px!important;font-size:20px}
+.support-mission,.counselling-support{max-width:850px;margin-top:52px;background:#f7f7f7;border-top:3px solid #a335ff;padding:30px}
+.support-mission p,.counselling-support p{margin:0 0 16px}
+.counselling-support .eyebrow{margin-bottom:18px}
+.impact-button{display:inline-flex;align-items:center;justify-content:center;background:#111;color:#fff;min-height:48px;padding:14px 22px;font-size:12px;line-height:1.6;font-weight:bold;letter-spacing:1.5px;text-align:center}
+.impact-button:hover{background:#502078}
+.resource-directory{margin:55px 0 42px;border-top:1px solid #ddd;padding-top:36px}
+#directory-controls{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;align-items:end;gap:16px;padding:22px;background:#f7f7f7;margin-top:24px}
+#directory-controls label{display:block;font-size:13px;font-weight:bold;margin-bottom:6px}
+#directory-controls input,#directory-controls select,#directory-controls button{width:100%;min-height:46px;padding:10px;border:1px solid #777;border-radius:0;background:white;color:#111;font:inherit;font-size:14px}
+#directory-controls input:focus-visible,#directory-controls select:focus-visible,#directory-controls button:focus-visible{outline:3px solid #ab55ff;outline-offset:3px}
+#directory-controls button{cursor:pointer;background:#111;color:white;font-weight:bold}
+#directory-status{font-weight:bold;font-size:14px;margin-bottom:8px}
+.small-note,.directory-notice,.awareness-note{font-size:12px;line-height:1.7;color:#555}
+.small-note a,.awareness-note a,.resource-card a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.resource-category{border-bottom:1px solid #ccc;padding:0;margin:0}
+.resource-category summary{cursor:pointer;min-height:56px;padding:18px 36px 18px 0;position:relative;font-size:16px;line-height:1.5;font-weight:bold;list-style:none}
+.resource-category summary::-webkit-details-marker{display:none}
+.resource-category summary::after{content:'+';position:absolute;right:4px;top:14px;font-size:24px;font-weight:400}
+.resource-category[open] summary::after{content:'−'}
+.resource-category summary:focus-visible{outline:3px solid #ab55ff;outline-offset:3px}
+.category-count{font-size:12px;color:#666;font-weight:normal;margin-left:8px;white-space:nowrap}
+.category-description{font-size:14px;color:#555;margin:0 0 18px}
+.resource-card{border:1px solid #ddd;padding:22px;margin:0 0 18px;background:white}
+.resource-card h3{font-family:Arial,sans-serif;font-size:18px;line-height:1.4;letter-spacing:0;text-transform:none;margin:0 0 14px;font-weight:bold;overflow-wrap:anywhere}
+.resource-card dl{margin:0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 16px;font-size:14px}
+.resource-card dt{font-weight:bold}.resource-card dd{margin:0;overflow-wrap:anywhere}
+.resource-card .small-note{margin:16px 0 0}
+.directory-notice{border-left:2px solid #999;padding-left:15px;margin-top:25px}
+.empty-category{font-size:14px;color:#555;padding:0 0 18px}
+.immediate-help{margin-top:48px;padding:26px;border:1px solid #ccc;background:#fafafa}
+.immediate-help h2{font-family:Arial,sans-serif;font-size:19px;font-weight:bold;letter-spacing:0;text-transform:none}
+.help-contacts{display:flex;flex-wrap:wrap;gap:18px 35px;list-style:none;margin:22px 0;padding:0}
+.help-contacts li{display:flex;flex-direction:column;gap:6px;max-width:270px;font-size:13px}
+.help-contacts a{font-size:20px;text-decoration:underline;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center;font-weight:bold}
+.awareness-note{max-width:850px;margin:20px 0 0}
+.impact-page footer{margin-top:0}
+@media(min-width:701px) and (max-width:1000px){.site-nav{padding:0 24px}.site-nav a,.impact-nav summary{font-size:10px;letter-spacing:1px}.site-nav .brand{width:130px}.site-nav .brand img{max-width:120px}}
+@media(max-width:700px){.impact-nav summary{font-size:9px;letter-spacing:1.5px;min-height:24px;min-width:44px;padding:0}.site-nav>div{gap:12px}.impact-menu{top:calc(100% + 8px)}.impact-menu a{font-size:13px;letter-spacing:.3px}.impact-content{padding:22px 24px 48px}.impact-breadcrumb{margin-bottom:32px}.impact-intro h1{font-size:44px}.impact-intro .eyebrow{font-size:11px;letter-spacing:3px}.impact-prose{font-size:15px}.support-mission,.counselling-support,.immediate-help{padding:22px}.counselling-support .eyebrow{letter-spacing:2px}.impact-button{width:100%;font-size:11px;padding:14px}.mission-message{font-size:18px}#directory-controls{grid-template-columns:1fr;padding:18px}.resource-card{padding:18px}.resource-card dl{grid-template-columns:1fr;gap:3px}.resource-card dd{margin-bottom:10px}.help-contacts{display:grid;gap:16px}.immediate-help h2{font-size:18px}}

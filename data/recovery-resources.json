@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sourceDocument": "South African Addiction Recovery Contact Directory – December 2026",
+  "sourceStatus": "awaiting-source",
+  "lastReviewed": null,
+  "categories": [
+    {
+      "id": "free-rehabilitation",
+      "name": "Free rehabilitation options",
+      "description": "Rehabilitation services explicitly established as free."
+    },
+    {
+      "id": "subsidised-rehabilitation",
+      "name": "Subsidised and potentially affordable rehabilitation",
+      "description": "Subsidies, eligibility and out-of-pocket costs must be confirmed with the provider."
+    },
+    {
+      "id": "private-rehabilitation",
+      "name": "Private rehabilitation centres",
+      "description": "Private treatment; fees and admission criteria must be confirmed directly."
+    },
+    {
+      "id": "community-meetings",
+      "name": "Community and church-based recovery meetings",
+      "description": "Meeting settings vary. Free attendance is not assumed unless explicitly confirmed."
+    },
+    {
+      "id": "free-support-networks",
+      "name": "Free addiction support networks",
+      "description": "Support networks explicitly established as free; not a substitute for medical treatment."
+    },
+    {
+      "id": "community-treatment",
+      "name": "Community-based treatment organisations",
+      "description": "Treatment organisations serving communities; costs and eligibility vary."
+    },
+    {
+      "id": "online-meetings",
+      "name": "Free online recovery meetings",
+      "description": "Online peer-support meetings explicitly established as free."
+    }
+  ],
+  "organisations": []
+}
