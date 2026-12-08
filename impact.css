@@ -28,7 +28,7 @@
 .impact-button{display:inline-flex;align-items:center;justify-content:center;background:#111;color:#fff;min-height:48px;padding:14px 22px;font-size:12px;line-height:1.6;font-weight:bold;letter-spacing:1.5px;text-align:center}
 .impact-button:hover{background:#502078}
 .resource-directory{margin:55px 0 42px;border-top:1px solid #ddd;padding-top:36px}
-#directory-controls{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;align-items:end;gap:16px;padding:22px;background:#f7f7f7;margin-top:24px}
+#directory-controls{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.8fr) auto;align-items:end;gap:16px;padding:22px;background:#f7f7f7;margin-top:24px}
 #directory-controls label{display:block;font-size:13px;font-weight:bold;margin-bottom:6px}
 #directory-controls input,#directory-controls select,#directory-controls button{width:100%;min-height:46px;padding:10px;border:1px solid #777;border-radius:0;background:white;color:#111;font:inherit;font-size:14px}
 #directory-controls input:focus-visible,#directory-controls select:focus-visible,#directory-controls button:focus-visible{outline:3px solid #ab55ff;outline-offset:3px}

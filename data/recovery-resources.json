@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "sourceDocument": "South African Addiction Recovery Contact Directory – December 2026",
-  "sourceStatus": "awaiting-source",
-  "lastReviewed": null,
+  "sourceDocument": "User-supplied South African Addiction Recovery Directory – December 2026",
+  "sourceStatus": "imported-partially-reviewed",
+  "lastReviewed": "2026-12-08",
   "categories": [
     {
       "id": "free-rehabilitation",
@@ -40,5 +40,812 @@
       "description": "Online peer-support meetings explicitly established as free."
     }
   ],
-  "organisations": []
+  "organisations": [
+    {
+      "id": "resource-01",
+      "name": "RETO South Africa – Benoni",
+      "categoryId": "free-rehabilitation",
+      "location": "Benoni",
+      "phones": [
+        "079 703 9680"
+      ],
+      "emails": [
+        "info@reto.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Supplied telephone matched an official organisation page online on 8 December 2026; not verified by telephone. Other supplied fields require direct confirmation.",
+      "verificationStatus": "partially-reviewed",
+      "costEligibility": "Listed as a free rehabilitation option in the supplied directory. Confirm eligibility, admission requirements and availability directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered.",
+      "sourceUrl": "https://www.reto.org.za/"
+    },
+    {
+      "id": "resource-02",
+      "name": "RETO – Paarl",
+      "categoryId": "free-rehabilitation",
+      "location": "Paarl",
+      "phones": [
+        "072 962 9966"
+      ],
+      "emails": [
+        "info@reto.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Supplied telephone matched an official organisation page online on 8 December 2026; not verified by telephone. Other supplied fields require direct confirmation.",
+      "verificationStatus": "partially-reviewed",
+      "costEligibility": "Listed as a free rehabilitation option in the supplied directory. Confirm eligibility, admission requirements and availability directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered.",
+      "sourceUrl": "https://www.reto.org.za/"
+    },
+    {
+      "id": "resource-03",
+      "name": "iThemba Clinic – Krugersdorp",
+      "categoryId": "free-rehabilitation",
+      "location": "Krugersdorp",
+      "phones": [
+        "011 956 2292"
+      ],
+      "emails": [
+        "reception@ithembaclinic.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Listed as a free rehabilitation option in the supplied directory. Confirm eligibility, admission requirements and availability directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-04",
+      "name": "Dr Fabian and Florence Ribeiro Treatment Centre – Cullinan",
+      "categoryId": "free-rehabilitation",
+      "location": "Cullinan",
+      "phones": [
+        "012 734 8300",
+        "012 734 8326"
+      ],
+      "emails": [],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Listed as a free rehabilitation option in the supplied directory. Confirm eligibility, admission requirements and availability directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-05",
+      "name": "Freedom Recovery Centre – Nigel",
+      "categoryId": "subsidised-rehabilitation",
+      "location": "Nigel",
+      "phones": [
+        "078 465 4243"
+      ],
+      "emails": [
+        "freedomrecovery@frcrehab.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Subsidised or potentially affordable; confirm treatment fees and eligibility directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-06",
+      "name": "SANCA Horizon – Boksburg",
+      "categoryId": "subsidised-rehabilitation",
+      "location": "Boksburg",
+      "phones": [
+        "011 917 5015"
+      ],
+      "emails": [
+        "info@horizonclinic.org"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Subsidised or potentially affordable; confirm treatment fees and eligibility directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-07",
+      "name": "Elim Clinic – Kempton Park",
+      "categoryId": "subsidised-rehabilitation",
+      "location": "Kempton Park",
+      "phones": [
+        "011 975 2951"
+      ],
+      "emails": [
+        "info@elimclin.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Subsidised or potentially affordable; confirm treatment fees and eligibility directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-08",
+      "name": "SANCA Nishtara – Lenasia",
+      "categoryId": "subsidised-rehabilitation",
+      "location": "Lenasia",
+      "phones": [
+        "011 854 5988"
+      ],
+      "emails": [
+        "info@sancanishtara.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Subsidised or potentially affordable; confirm treatment fees and eligibility directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-09",
+      "name": "SANCA Greater Heidelberg",
+      "categoryId": "subsidised-rehabilitation",
+      "location": "Heidelberg",
+      "phones": [
+        "016 349 2892"
+      ],
+      "emails": [
+        "suzette@sancaheidelberg.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Subsidised or potentially affordable; confirm treatment fees and eligibility directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-10",
+      "name": "Houghton House – Randburg",
+      "categoryId": "private-rehabilitation",
+      "location": "Randburg",
+      "phones": [
+        "011 787 9142"
+      ],
+      "emails": [
+        "info@houghtonhouse.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Private treatment; confirm fees and admission requirements directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-11",
+      "name": "Changes Addiction Rehab – Northcliff",
+      "categoryId": "private-rehabilitation",
+      "location": "Northcliff",
+      "phones": [
+        "081 444 7000"
+      ],
+      "emails": [
+        "change@changesrehab.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Private treatment; confirm fees and admission requirements directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-12",
+      "name": "Clearview Clinic – Pretoria",
+      "categoryId": "private-rehabilitation",
+      "location": "Pretoria",
+      "phones": [
+        "012 819 1422"
+      ],
+      "emails": [
+        "info@clearviewclinicsa.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Private treatment; confirm fees and admission requirements directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-13",
+      "name": "Crossroads Recovery – Johannesburg",
+      "categoryId": "private-rehabilitation",
+      "location": "Johannesburg",
+      "phones": [
+        "074 895 1043"
+      ],
+      "emails": [
+        "admissionsjhb@crossroadsrecovery.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Private treatment; confirm fees and admission requirements directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-14",
+      "name": "Crossroads Recovery – Pretoria",
+      "categoryId": "private-rehabilitation",
+      "location": "Pretoria",
+      "phones": [
+        "082 653 3311"
+      ],
+      "emails": [
+        "admissions@crossroadsrecovery.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "costEligibility": "Private treatment; confirm fees and admission requirements directly.",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-15",
+      "name": "Alberton Methodist Church – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Alberton",
+      "phones": [
+        "011 907 2807"
+      ],
+      "emails": [
+        "james@amc.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-16",
+      "name": "Bridge Church Alberton – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Alberton",
+      "phones": [
+        "079 871 8080"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-17",
+      "name": "St Andrews Community Church, Benoni – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Benoni",
+      "phones": [
+        "084 525 8817"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-18",
+      "name": "Thrive Church, Boksburg – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Boksburg",
+      "phones": [
+        "073 831 1823"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Thursday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-19",
+      "name": "New Day Church, Edenvale – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Edenvale",
+      "phones": [
+        "084 525 8817"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Tuesday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-20",
+      "name": "Word and Life Boksburg – REACH",
+      "categoryId": "community-meetings",
+      "location": "Boksburg",
+      "phones": [
+        "082 440 7453"
+      ],
+      "emails": [
+        "karien@woordenlewe.com"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Tuesday 18:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-21",
+      "name": "Maranatha Church, Kempton Park – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Kempton Park",
+      "phones": [
+        "073 831 1823"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Tuesday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-22",
+      "name": "Upper Room Christian Centre, Haddon – Celebrate Recovery",
+      "categoryId": "community-meetings",
+      "location": "Haddon",
+      "phones": [
+        "011 683 0075"
+      ],
+      "emails": [
+        "uccjhbsouth@gmail.com"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Friday evenings",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-23",
+      "name": "Northfield Methodist Church, Benoni – Revival Addiction Support",
+      "categoryId": "community-meetings",
+      "location": "Benoni",
+      "phones": [
+        "083 651 3339"
+      ],
+      "emails": [
+        "aldasmit123@gmail.com"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 18:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-24",
+      "name": "New Harvest Christian Fellowship, Honeydew – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Honeydew",
+      "phones": [
+        "083 268 2550"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Tuesday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-25",
+      "name": "Fellowship Church, Randburg – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Randburg",
+      "phones": [
+        "083 268 2550"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-26",
+      "name": "GraceCOV Church, Centurion – HEAL",
+      "categoryId": "community-meetings",
+      "location": "Centurion",
+      "phones": [
+        "073 831 1823"
+      ],
+      "emails": [
+        "healgm@mweb.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free.",
+      "notes": "HEAL central organisational contact, not an individual branch email."
+    },
+    {
+      "id": "resource-27",
+      "name": "Hatfield Christian Church – Hope Centre",
+      "categoryId": "community-meetings",
+      "location": "",
+      "phones": [
+        "012 368 2444"
+      ],
+      "emails": [
+        "hope@hatfield.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Alternate Tuesdays 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-28",
+      "name": "View Church, Table View",
+      "categoryId": "community-meetings",
+      "location": "Table View, Western Cape",
+      "phones": [
+        "076 484 9054"
+      ],
+      "emails": [
+        "gael.leroux@viewchurch.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 19:00",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-29",
+      "name": "Christ Church Kenilworth – Addiction Recovery Group",
+      "categoryId": "community-meetings",
+      "location": "Kenilworth, Western Cape",
+      "phones": [],
+      "emails": [
+        "hello@cck.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Monday 18:45",
+      "costEligibility": "Confirm meeting times, participation requirements and whether meetings are free."
+    },
+    {
+      "id": "resource-30",
+      "name": "Narcotics Anonymous – Johannesburg",
+      "categoryId": "free-support-networks",
+      "location": "Johannesburg",
+      "phones": [
+        "082 899 8816"
+      ],
+      "emails": [],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Supplied telephone matched an official organisation page online on 8 December 2026; not verified by telephone. Other supplied fields require direct confirmation.",
+      "verificationStatus": "partially-reviewed",
+      "contactForm": "https://na.org.za/jhb/contact-us/",
+      "sourceUrl": "https://na.org.za/jhb/contact-us/",
+      "whatsappConfirmed": true,
+      "whatsapp": "+27828998816"
+    },
+    {
+      "id": "resource-31",
+      "name": "Narcotics Anonymous – Pretoria",
+      "categoryId": "free-support-networks",
+      "location": "Pretoria",
+      "phones": [
+        "0861 006 962"
+      ],
+      "emails": [
+        "pta-menshelpline@na.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review"
+    },
+    {
+      "id": "resource-32",
+      "name": "Narcotics Anonymous – Western Cape",
+      "categoryId": "free-support-networks",
+      "location": "Western Cape",
+      "phones": [
+        "063 744 7049"
+      ],
+      "emails": [
+        "wc-helpline@na.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review"
+    },
+    {
+      "id": "resource-33",
+      "name": "Alcoholics Anonymous – National",
+      "categoryId": "free-support-networks",
+      "location": "National",
+      "phones": [
+        "0861 435 722"
+      ],
+      "emails": [
+        "gso@aasouthafrica.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Supplied telephone matched an official organisation page online on 8 December 2026; not verified by telephone. Other supplied fields require direct confirmation.",
+      "verificationStatus": "partially-reviewed",
+      "sourceUrl": "https://aasouthafrica.org.za/meetings-list/"
+    },
+    {
+      "id": "resource-34",
+      "name": "Cocaine Anonymous South Africa",
+      "categoryId": "free-support-networks",
+      "location": "South Africa",
+      "phones": [
+        "069 377 9680"
+      ],
+      "emails": [],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Supplied telephone matched an official organisation page online on 8 December 2026; not verified by telephone. Other supplied fields require direct confirmation.",
+      "verificationStatus": "partially-reviewed",
+      "website": "https://ca.org.za/casa/",
+      "sourceUrl": "https://ca.org.za/casa/"
+    },
+    {
+      "id": "resource-35",
+      "name": "SADAG – National",
+      "categoryId": "free-support-networks",
+      "location": "National",
+      "phones": [
+        "0800 121 314"
+      ],
+      "emails": [
+        "zane@anxiety.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Supplied telephone matched an official organisation page online on 8 December 2026; not verified by telephone. Other supplied fields require direct confirmation.",
+      "verificationStatus": "partially-reviewed",
+      "sourceUrl": "https://www.sadag.org/index"
+    },
+    {
+      "id": "resource-36",
+      "name": "Al-Anon – Family support",
+      "categoryId": "free-support-networks",
+      "location": "",
+      "phones": [
+        "0861 252 666"
+      ],
+      "emails": [
+        "alanongso@iafrica.com"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review"
+    },
+    {
+      "id": "resource-37",
+      "name": "SANCA Eastern Gauteng",
+      "categoryId": "community-treatment",
+      "location": "Eastern Gauteng",
+      "phones": [
+        "011 892 0875"
+      ],
+      "emails": [
+        "info@sancaeastengauteng.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-38",
+      "name": "SANCA Central Rand",
+      "categoryId": "community-treatment",
+      "location": "Central Rand",
+      "phones": [
+        "011 836 2460"
+      ],
+      "emails": [
+        "info@sancacentral.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-39",
+      "name": "SANCA Soweto",
+      "categoryId": "community-treatment",
+      "location": "Soweto",
+      "phones": [
+        "011 984 4290"
+      ],
+      "emails": [
+        "info@sancasoweto.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-40",
+      "name": "SANCA Vaal Triangle",
+      "categoryId": "community-treatment",
+      "location": "Vaal Triangle",
+      "phones": [
+        "016 933 2055"
+      ],
+      "emails": [
+        "info@sancavaal.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-41",
+      "name": "SANCA Castle Carey – Pretoria",
+      "categoryId": "community-treatment",
+      "location": "Pretoria",
+      "phones": [
+        "012 542 1121"
+      ],
+      "emails": [
+        "info@sancapta.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-42",
+      "name": "SANCA Thusong – Pretoria",
+      "categoryId": "community-treatment",
+      "location": "Pretoria",
+      "phones": [
+        "064 647 1106"
+      ],
+      "emails": [
+        "info@sancathusong.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-43",
+      "name": "Stabilis Treatment Centre",
+      "categoryId": "community-treatment",
+      "location": "",
+      "phones": [
+        "012 333 7702"
+      ],
+      "emails": [
+        "info@stabilistc.co.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "notes": "Confirm whether residential, outpatient or another treatment format is offered."
+    },
+    {
+      "id": "resource-44",
+      "name": "Addiction and substance abuse",
+      "categoryId": "online-meetings",
+      "location": "Online",
+      "phones": [
+        "073 173 5391"
+      ],
+      "emails": [
+        "zane@anxiety.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Wednesdays",
+      "notes": "Contact: Megan."
+    },
+    {
+      "id": "resource-45",
+      "name": "Recovering substance users",
+      "categoryId": "online-meetings",
+      "location": "Online",
+      "phones": [
+        "072 309 6586"
+      ],
+      "emails": [
+        "zane@anxiety.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Wednesdays",
+      "notes": "Contact: Eugene."
+    },
+    {
+      "id": "resource-46",
+      "name": "Young adults struggling with substance use",
+      "categoryId": "online-meetings",
+      "location": "Online",
+      "phones": [
+        "068 029 3352"
+      ],
+      "emails": [
+        "zane@anxiety.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Saturdays",
+      "notes": "Contact: Donald."
+    },
+    {
+      "id": "resource-47",
+      "name": "Families affected by substance abuse",
+      "categoryId": "online-meetings",
+      "location": "Online",
+      "phones": [
+        "082 546 2368"
+      ],
+      "emails": [
+        "zane@anxiety.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Every second Thursday",
+      "notes": "Contact: Raylene."
+    },
+    {
+      "id": "resource-48",
+      "name": "Loved ones supporting someone with addiction",
+      "categoryId": "online-meetings",
+      "location": "Online",
+      "phones": [
+        "011 234 4837"
+      ],
+      "emails": [
+        "zane@anxiety.org.za"
+      ],
+      "reviewedAt": "2026-12-08",
+      "reviewMethod": "Transcribed and reviewed against the user-supplied December 2026 directory; independent contact verification pending.",
+      "verificationStatus": "pending-official-review",
+      "meetings": "Thursdays",
+      "notes": "Contact: SADAG."
+    }
+  ]
 }

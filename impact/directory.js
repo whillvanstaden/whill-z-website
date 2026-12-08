@@ -22,10 +22,10 @@ const RecoveryDirectory = (() => {
     }
     return data;
   }
-  function buildView(data, query = '', selected = '') {
+  function buildView(data, query = '', selected = '', location = '') {
     const words = normalise(query).split(/\s+/).filter(Boolean);
     return data.categories.filter(category => !selected || category.id === selected).map(category => {
-      const organisations = data.organisations.filter(item => item.categoryId === category.id).filter(item => {
+      const organisations = data.organisations.filter(item => item.categoryId === category.id && (!location || (item.location || 'Location not supplied') === location)).filter(item => {
         const text = normalise([item.name, item.location, category.name].join(' '));
         return words.every(word => text.includes(word));
       });
@@ -40,6 +40,7 @@ if (typeof document !== 'undefined') (async () => {
   const results = document.getElementById('directory-results');
   const query = document.getElementById('directory-query');
   const category = document.getElementById('directory-category');
+  const location = document.getElementById('directory-location');
   const clear = document.getElementById('directory-clear');
   const review = document.getElementById('directory-review');
   function element(tag, text, className) {
@@ -89,21 +90,22 @@ if (typeof document !== 'undefined') (async () => {
     if (!response.ok) throw new Error('Directory unavailable');
     const data = RecoveryDirectory.validate(await response.json());
     for (const item of data.categories) { const option = element('option', item.name); option.value = item.id; category.append(option); }
-    [query, category, clear].forEach(control => { control.disabled = false; });
+    [...new Set(data.organisations.map(item => item.location || 'Location not supplied'))].sort().forEach(place => { const option = element('option', place); option.value = place; location.append(option); });
+    [query, category, location, clear].forEach(control => { control.disabled = false; });
     review.textContent = data.lastReviewed && /^\d{4}-\d{2}-\d{2}$/.test(data.lastReviewed)
-      ? 'Directory information last reviewed: ' + data.lastReviewed + '. Review methods are recorded with individual entries.'
+      ? 'Directory information last reviewed: ' + data.lastReviewed + '. Reviewed against the supplied directory; most contacts await independent confirmation. Review methods are recorded with individual entries.'
       : 'Directory contact review pending: the source directory has not yet been supplied.';
     function render() {
-      const groups = RecoveryDirectory.buildView(data, query.value, category.value);
+      const groups = RecoveryDirectory.buildView(data, query.value, category.value, location.value);
       const count = groups.reduce((sum, group) => sum + group.organisations.length, 0);
-      const filtered = Boolean(query.value.trim() || category.value);
+      const filtered = Boolean(query.value.trim() || category.value || location.value);
       status.textContent = data.sourceStatus === 'awaiting-source'
         ? 'Organisation listings are awaiting the supplied recovery contact directory.'
         : count + (count === 1 ? ' organisation found.' : ' organisations found.');
       results.replaceChildren();
       if (!count && filtered) results.append(element('p', 'No organisations match these filters. Try another name, location or category.', 'empty-category'));
       for (const group of groups) {
-        if (query.value.trim() && !group.organisations.length) continue;
+        if (filtered && !group.organisations.length) continue;
         const details = element('details', null, 'resource-category');
         details.open = filtered;
         const summary = element('summary', group.category.name);
@@ -115,8 +117,8 @@ if (typeof document !== 'undefined') (async () => {
       }
     }
     document.getElementById('directory-controls').addEventListener('submit', event => event.preventDefault());
-    query.addEventListener('input', render); category.addEventListener('change', render);
-    clear.addEventListener('click', () => { query.value = ''; category.value = ''; render(); query.focus(); });
+    query.addEventListener('input', render); category.addEventListener('change', render); location.addEventListener('change', render);
+    clear.addEventListener('click', () => { query.value = ''; category.value = ''; location.value = ''; render(); query.focus(); });
     render();
   } catch {
     status.textContent = 'The recovery directory could not be loaded. Please try again later. For urgent help, use the contacts below.';
