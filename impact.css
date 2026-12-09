@@ -26,8 +26,8 @@
 .impact-prose{max-width:780px;font-size:16px}
 .impact-prose p{margin:0 0 22px}
 .impact-content h2{font-size:clamp(29px,3vw,40px);line-height:1.15;margin:0 0 18px}
-.mission-message{border-left:3px solid #a335ff;padding:8px 0 8px 22px;margin-top:32px!important;font-size:20px}
-.support-mission,.counselling-support{max-width:850px;margin-top:52px;background:#f7f7f7;border-top:3px solid #a335ff;padding:30px}
+.mission-message{border-left:3px solid #ffd400;padding:8px 0 8px 22px;margin-top:32px!important;font-size:20px}
+.support-mission,.counselling-support{max-width:850px;margin-top:52px;background:#f7f7f7;border-top:3px solid #ffd400;padding:30px}
 .support-mission p,.counselling-support p{margin:0 0 16px}
 .counselling-support .eyebrow{margin-bottom:18px}
 .impact-button{display:inline-flex;align-items:center;justify-content:center;background:#111;color:#fff;min-height:48px;padding:14px 22px;font-size:12px;line-height:1.6;font-weight:bold;letter-spacing:1.5px;text-align:center}
