@@ -9,7 +9,7 @@ function validCampaignUrl(value) {
 }
 if (typeof module !== 'undefined') module.exports = { validCampaignUrl };
 if (typeof document !== 'undefined') {
-  fetch('../data/impact-config.json').then(response => {
+  fetch('../data/impact-config.json', { cache: 'no-store' }).then(response => {
     if (!response.ok) throw new Error('Configuration unavailable');
     return response.json();
   }).then(config => {
