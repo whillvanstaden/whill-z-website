@@ -1,7 +1,7 @@
 /* Secondary Impact pages use the existing artist colours and type system. */
 /* Raised white logo with a violet edge and a soft shadow against the header. */
 .site-nav .brand{perspective:700px;overflow:visible}
-.site-nav .brand img{filter:brightness(0) invert(1) drop-shadow(1px 1px 0 #d5b9e8) drop-shadow(1px 1px 0 #82539f) drop-shadow(1px 1px 0 #482657) drop-shadow(0 6px 5px #000b) drop-shadow(0 0 8px #ad55ef38);transform:rotateX(5deg) rotateY(-7deg);transition:transform .25s ease;transform-origin:center}
+.site-nav .brand img{filter:drop-shadow(0 4px 5px #0008);transform:none;transition:transform .25s ease;transform-origin:center}
 .site-nav .brand:hover img,.site-nav .brand:focus-visible img{transform:translateY(-2px) rotateX(2deg) rotateY(-3deg) scale(1.025)}
 @media(prefers-reduced-motion:reduce){.site-nav .brand img{transition:none}.site-nav .brand:hover img,.site-nav .brand:focus-visible img{transform:rotateX(5deg) rotateY(-7deg)}}
 [hidden]{display:none!important}
